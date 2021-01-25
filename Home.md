@@ -23,7 +23,7 @@ The Juxt Configuration is a JSON formatted document with the following propertie
 -	**isPublic** – *true/false* - This value determines if your Juxt results are public to everyone. Default is false. 
 
 Here is an example configuration: 
-```{
+`{
   "name": "My First Juxt",
   "description": "This is my first Juxt. It’s just an example.",
   "key_columns": [
@@ -36,4 +36,10 @@ Here is an example configuration:
   "side2_name": "New",
   "ignore_extra_columns": false,
   "isPublic": true
-}```
+}`
+
+
+# Zapier Integration
+Are you looking to use Juxt in your Zapier workflow? Use our app with this setup link: 
+
+[https://zapier.com/developer/public-invite/124039/e3baa7c42e9bce881d3c2c42208abb1d/](https://zapier.com/developer/public-invite/124039/e3baa7c42e9bce881d3c2c42208abb1d/)
